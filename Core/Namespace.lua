@@ -7,6 +7,8 @@
 ---@field addonName string 插件名
 ---@field VERSION string 版本常數
 ---@field Client DenebClient
+---@field Readability DenebReadability
+---@field Cooldown DenebCooldown
 ---@field isPanelShown? boolean 面板現在是否顯示；還沒建立時為 nil
 
 ---@type string, DenebNamespace

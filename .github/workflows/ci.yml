@@ -29,7 +29,6 @@ jobs:
         uses: leafo/gh-actions-lua@v10
         with:
           luaVersion: "5.1.5"
-      # toc 與規格檔還不存在時，跳過對應的步驟。
       - name: 安裝 LuaRocks
         if: hashFiles('spec/**/*_spec.lua') != ''
         uses: leafo/gh-actions-luarocks@v4

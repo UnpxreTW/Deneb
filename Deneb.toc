@@ -9,4 +9,6 @@
 
 Core/Namespace.lua
 Core/Client.lua
+Core/Readability.lua
+Core/Cooldown.lua
 API.lua
