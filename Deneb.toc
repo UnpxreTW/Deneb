@@ -11,4 +11,6 @@ Core/Namespace.lua
 Core/Client.lua
 Core/Readability.lua
 Core/Cooldown.lua
+Data/KeystoneTeleports.lua
+Core/SeasonTeleports.lua
 API.lua
