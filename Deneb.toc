@@ -13,4 +13,6 @@ Core/Readability.lua
 Core/Cooldown.lua
 Data/KeystoneTeleports.lua
 Core/SeasonTeleports.lua
+Data/ItemTeleports.lua
+Core/ExpansionGroups.lua
 API.lua
