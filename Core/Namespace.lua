@@ -1,0 +1,16 @@
+-- SPDX-FileCopyrightText: 2026 Unpxre (GitHub: UnpxreTW)
+-- SPDX-License-Identifier: Apache-2.0
+
+-- 插件命名空間：插件名與版本常數。
+
+---@class DenebNamespace
+---@field addonName string 插件名
+---@field VERSION string 版本常數
+---@field Client DenebClient
+---@field isPanelShown? boolean 面板現在是否顯示；還沒建立時為 nil
+
+---@type string, DenebNamespace
+local addonName, private = ...
+
+private.addonName = addonName
+private.VERSION = "0.1.0"
