@@ -11,6 +11,8 @@
 ---@field Cooldown DenebCooldown
 ---@field KeystoneTeleports table<integer, integer[]>
 ---@field SeasonTeleports DenebSeasonTeleports
+---@field ItemTeleports DenebItemTeleport[]
+---@field ExpansionGroups DenebExpansionGroups
 ---@field isPanelShown? boolean 面板現在是否顯示；還沒建立時為 nil
 
 ---@type string, DenebNamespace
