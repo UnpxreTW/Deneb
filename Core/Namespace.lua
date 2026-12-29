@@ -15,6 +15,8 @@
 ---@field ExpansionGroups DenebExpansionGroups
 ---@field HearthstoneToys integer[]
 ---@field HouseChoice DenebHouseChoiceModule
+---@field Contents DenebContent[]
+---@field Placement DenebPlacement
 ---@field isPanelShown? boolean 面板現在是否顯示；還沒建立時為 nil
 
 ---@type string, DenebNamespace
