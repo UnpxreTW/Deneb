@@ -15,4 +15,6 @@ Data/KeystoneTeleports.lua
 Core/SeasonTeleports.lua
 Data/ItemTeleports.lua
 Core/ExpansionGroups.lua
+Data/HearthstoneToys.lua
+Core/HouseChoice.lua
 API.lua
