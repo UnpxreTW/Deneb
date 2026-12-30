@@ -27,8 +27,12 @@ end
 
 describe("整支插件", function()
 	local private, added
+	local original = _G.GetBuildInfo
 
 	before_each(function()
+		_G.GetBuildInfo = function()
+			return "", "", "", 120107
+		end
 		local before = {}
 		for name in pairs(_G) do
 			before[name] = true
@@ -46,7 +50,7 @@ describe("整支插件", function()
 	end)
 
 	after_each(function()
-		_G.Deneb = nil
+		_G.Deneb, _G.GetBuildInfo = nil, original
 	end)
 
 	it("只多出全域表 Deneb", function()

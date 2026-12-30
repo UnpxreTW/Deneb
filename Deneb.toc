@@ -17,4 +17,6 @@ Data/ItemTeleports.lua
 Core/ExpansionGroups.lua
 Data/HearthstoneToys.lua
 Core/HouseChoice.lua
+Data/Contents.lua
+Core/Placement.lua
 API.lua
