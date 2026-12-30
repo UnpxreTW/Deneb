@@ -1,9 +1,11 @@
-# Deneb
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/intro-dark.svg"><img alt="Deneb. World of Warcraft addon that adds a panel beside the Esc game menu, with shortcut buttons for travel, camps and professions. 在魔獸世界的 Esc 遊戲選單旁，加上傳送、營地與專業技能的快捷按鈕。" src="docs/readme/intro-light.svg" width="100%" height="310"></picture>
 
-魔獸世界 Esc 遊戲選單的擴展面板：在選單旁放傳送、營地與專業技能的快捷按鈕；屬於 Astrolabe 插件組，同一份程式支援正式版與永恆版。
+## Status
 
-> 實驗性：原始碼陸續加入中，內容還不完整，目前不能安裝使用。
+Experimental. Source code is still being added, and the addon can't be installed or used yet.
+
+[README in Traditional Chinese](docs/README.zh-TW.md)
 
 ## License
 
-Apache-2.0，見 `LICENSE` 與 `LICENSES/`（REUSE 佈局）。
+[Apache-2.0](LICENSE)
