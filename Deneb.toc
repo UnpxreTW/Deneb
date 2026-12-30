@@ -3,7 +3,7 @@
 
 ## Interface: 120107, 16001
 ## Title: Deneb
-## Notes: Armillary 遊戲選單擴展：在 Esc 選單旁放傳送、營地與專業技能的快捷按鈕
+## Notes: Astrolabe 遊戲選單擴展：在 Esc 選單旁放傳送、營地與專業技能的快捷按鈕
 ## Version: 0.1.0
 ## X-License: Apache-2.0
 
