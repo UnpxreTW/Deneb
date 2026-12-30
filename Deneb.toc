@@ -5,6 +5,7 @@
 ## Title: Deneb
 ## Notes: Armillary 遊戲選單擴展：在 Esc 選單旁放傳送、營地與專業技能的快捷按鈕
 ## Version: 0.1.0
+## IconTexture: Interface\AddOns\Deneb\Media\Icon
 ## X-License: Apache-2.0
 
 Core/Namespace.lua
