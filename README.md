@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/intro-dark.svg"><img alt="Deneb. World of Warcraft addon that adds a panel beside the Esc game menu, with shortcut buttons for travel, camps and professions. 在魔獸世界的 Esc 遊戲選單旁，加上傳送、營地與專業技能的快捷按鈕。" src="docs/readme/intro-light.svg" width="100%" height="310"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/intro-dark.svg"><img alt="Deneb. World of Warcraft addon in the Astrolabe series. Keep the things you use most right beside the Esc menu. Lightweight, and works right out of the box. For Retail and WoW Forever. 魔獸世界插件，Astrolabe 系列。把常用的功能，放到 Esc 選單旁邊。輕量，開箱即用。支援正式版與永恆版。" src="docs/readme/intro-light.svg" width="100%" height="240"></picture>
 
 ## Status
 
