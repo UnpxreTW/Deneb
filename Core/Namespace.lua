@@ -19,6 +19,8 @@
 ---@field Contents DenebContent[]
 ---@field PanelItems DenebPanelItems
 ---@field Placement DenebPlacement
+---@field Hearthstone DenebHearthstone
+---@field PanelContents DenebPanelContents
 ---@field isPanelShown? boolean 面板現在是否顯示；還沒建立時為 nil
 
 ---@type string, DenebNamespace
