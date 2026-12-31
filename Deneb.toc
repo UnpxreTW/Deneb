@@ -24,4 +24,6 @@ Core/HouseChoice.lua
 Data/Contents.lua
 Data/PanelItems.lua
 Core/Placement.lua
+Core/Hearthstone.lua
+Core/PanelContents.lua
 API.lua
