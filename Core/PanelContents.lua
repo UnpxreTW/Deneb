@@ -58,7 +58,7 @@ local builders = {}
 function builders.hearthstone(state, items)
 	local sections = {}
 	local itemID = private.Hearthstone.resolve(state.hearthstone, private.Hearthstone.available(state.countOf))
-	-- 退回普通爐石時，身上不一定有普通爐石。
+	-- 算出來是普通爐石時，身上不一定有它，沒有就不列。
 	if has(state, itemID) then
 		appendRow(sections, { { kind = "item", id = itemID } })
 	end

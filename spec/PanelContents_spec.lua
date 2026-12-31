@@ -101,8 +101,9 @@ describe("PanelContents", function()
 		assert.are.same({ "1:556" }, build("hearthstone", { hearthstone = 284163, spells = setOf(556) }))
 	end)
 
-	it("沒有選爐石、身上只有血色爐石時不列", function()
-		assert.are.same({}, build("hearthstone", { items = setOf(284163) }))
+	it("身上只有血色爐石時，沒選過就用它，選了普通爐石就不列", function()
+		assert.are.same({ "1:284163" }, build("hearthstone", { items = setOf(284163) }))
+		assert.are.same({}, build("hearthstone", { items = setOf(284163), hearthstone = 6948 }))
 	end)
 
 	it("法師的傳送與傳送門上下對齊同一個城市，都沒學的城市不佔欄", function()

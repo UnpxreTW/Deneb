@@ -1,7 +1,8 @@
 -- SPDX-FileCopyrightText: 2026 Unpxre (GitHub: UnpxreTW)
 -- SPDX-License-Identifier: Apache-2.0
 
--- 這個角色用哪一顆爐石：現在有哪些可以選，選的那顆不能用時退回普通爐石。純計算，數量由呼叫端提供。
+-- 這個角色用哪一顆爐石：現在有哪些可以選，選的那顆不能用時退回普通爐石；沒選過就用背包裡有的，普通爐石優先。
+-- 純計算，數量由呼叫端提供。
 
 ---@type string, DenebNamespace
 local _, private = ...
@@ -50,11 +51,15 @@ end
 
 ---現在要用哪一顆。
 ---@param chosen integer|nil 這個角色選的；沒選過為 nil
----@param available integer[]
+---@param available integer[] 現在有的，照 `CANDIDATES` 的順序
 ---@return integer itemID
 ---@return boolean isFallback 選了別顆、但現在不能用
 function Hearthstone.resolve(chosen, available)
-	if chosen == nil or chosen == Hearthstone.STANDARD then
+	if chosen == nil then
+		-- 普通爐石排在最前面，有它就是它；一顆都沒有時仍回傳普通爐石。
+		return available[1] or Hearthstone.STANDARD, false
+	end
+	if chosen == Hearthstone.STANDARD then
 		return Hearthstone.STANDARD, false
 	end
 	for _, itemID in ipairs(available) do
