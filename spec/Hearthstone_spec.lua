@@ -67,7 +67,7 @@ describe("Hearthstone", function()
 		assert.is_false(Hearthstone.isCandidate(nil))
 	end)
 
-	it("沒選過時普通爐石優先，沒有它就用第一顆有的，一顆都沒有仍是普通爐石，都不算退回", function()
+	it("沒選過時普通爐石優先，沒有它就用第一顆有的，都沒有仍是普通爐石", function()
 		assert.are.same({ STANDARD, false }, { Hearthstone.resolve(nil, { STANDARD, SCARLET }) })
 		assert.are.same({ SCARLET, false }, { Hearthstone.resolve(nil, { SCARLET }) })
 		assert.are.same({ SCARLET, false }, { Hearthstone.resolve(nil, { SCARLET, 1 }) })
