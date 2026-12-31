@@ -9,6 +9,7 @@
 ---@field Client DenebClient
 ---@field Readability DenebReadability
 ---@field Cooldown DenebCooldown
+---@field Locale DenebLocale
 ---@field KeystoneTeleports table<integer, integer[]>
 ---@field SeasonTeleports DenebSeasonTeleports
 ---@field ItemTeleports DenebItemTeleport[]
@@ -16,6 +17,7 @@
 ---@field HearthstoneToys integer[]
 ---@field HouseChoice DenebHouseChoiceModule
 ---@field Contents DenebContent[]
+---@field PanelItems DenebPanelItems
 ---@field Placement DenebPlacement
 ---@field isPanelShown? boolean 面板現在是否顯示；還沒建立時為 nil
 
