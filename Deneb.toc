@@ -14,6 +14,7 @@ Core/Client.lua
 Core/Readability.lua
 Core/Cooldown.lua
 Core/Locale.lua
+Shared/PixelGrid.lua
 Locales/zhTW.lua
 Data/KeystoneTeleports.lua
 Core/SeasonTeleports.lua

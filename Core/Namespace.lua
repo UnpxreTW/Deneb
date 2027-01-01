@@ -10,6 +10,7 @@
 ---@field Readability DenebReadability
 ---@field Cooldown DenebCooldown
 ---@field Locale DenebLocale
+---@field PixelGrid DenebPixelGrid
 ---@field KeystoneTeleports table<integer, integer[]>
 ---@field SeasonTeleports DenebSeasonTeleports
 ---@field ItemTeleports DenebItemTeleport[]

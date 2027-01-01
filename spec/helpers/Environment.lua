@@ -1,16 +1,18 @@
 -- SPDX-FileCopyrightText: 2026 Unpxre (GitHub: UnpxreTW)
 -- SPDX-License-Identifier: Apache-2.0
 
--- 測試用的假遊戲環境：受限制值與遊戲語言。
+-- 測試用的假遊戲環境：受限制值、遊戲語言與螢幕的像素。
 
 ---@class DenebTestEnvironment
 ---@field saved table<string, { value: any }> 裝上前的全域
 ---@field locale string `GetLocale()` 回傳的語言代碼
+---@field physicalHeight integer 螢幕高幾個像素
 local Environment = {}
 Environment.__index = Environment
 
 local MANAGED_GLOBALS = {
 	"GetLocale",
+	"PixelUtil",
 	"issecretvalue",
 }
 
@@ -46,7 +48,7 @@ end
 
 ---@return DenebTestEnvironment
 function Environment.new()
-	return setmetatable({ saved = {}, locale = "zhTW" }, Environment)
+	return setmetatable({ saved = {}, locale = "zhTW", physicalHeight = 768 }, Environment)
 end
 
 function Environment:install()
@@ -58,6 +60,16 @@ function Environment:install()
 	_G.GetLocale = function()
 		return self.locale
 	end
+	-- 畫面固定高 768 個單位；長度取到最近的像素，給了 `minimum` 就至少那麼多個像素。
+	--
+	-- Note: 沒有模擬兩種輸入：負值又給 `minimum`，以及負值剛好落在兩個像素正中間。
+	_G.PixelUtil = {
+		GetNearestPixelSize = function(size, scale, minimum)
+			local unitsPerPixel = 768 / self.physicalHeight
+			local pixels = math.floor(size * scale / unitsPerPixel + 0.5)
+			return math.max(pixels, minimum or -math.huge) * unitsPerPixel / scale
+		end,
+	}
 end
 
 function Environment:uninstall()
