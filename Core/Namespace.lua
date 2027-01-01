@@ -11,6 +11,7 @@
 ---@field Cooldown DenebCooldown
 ---@field Locale DenebLocale
 ---@field PixelGrid DenebPixelGrid
+---@field JoinedFrame DenebJoinedFrame
 ---@field KeystoneTeleports table<integer, integer[]>
 ---@field SeasonTeleports DenebSeasonTeleports
 ---@field ItemTeleports DenebItemTeleport[]
